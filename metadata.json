@@ -1,0 +1,6 @@
+{
+  "name": "Streamly",
+  "description": "A modern, responsive dark-themed video-sharing and creator streaming platform inspired by YouTube and Kick.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
